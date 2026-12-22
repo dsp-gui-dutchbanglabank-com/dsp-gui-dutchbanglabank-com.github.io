@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T15:30:18.430Z",
+  "updatedAt": "2026-12-22T15:31:54.909Z",
   "accounts": [
     {
       "certificateRef": "ref=8188~qqPHj0JOnOHdV3X2iJhUXvYyuVUDy6FEVZbRYfdqYFcZaJgcJbz1Hkd9y7kshlbLMt7PYpmlvAKP0wEPC0ARDm7MKcx3LorQSgFh07NWSaNPHy1sYfdq2eMyAxPN961O2uvL4qgSAPOrUvIwrv5f3VQXLSN9tCgrlMacT2nTvewDUzwh2vzaUzJO8fICOaZX8H3yQOdq",
@@ -521,6 +521,18 @@
     {
       "certificateRef": "ref=5139~UHvwhWd1NO1TeFyjZePH3dRxPTyGtMZ76aqjSRPrSDBGn6WfWtA4HqC9PgvE7EEGUhJGcl0YWcN7NHUoFIIaSBNrV26bGjpODcpeUcx2HkOu5FFNFtgL1L9z",
       "statementRef": "ref=4675~Rh7RJSCNCZ7mHgJ8eFTWT5aA3k0f6o1mSWgSs7AnnyWYEF6LhsIM4IpPqcQyZPh5s4xhOBjwHza014P7t9xcF2CKTaPSVnathsaB2JSwrB5yyDtr4TjYH6gP",
+      "accountNo": "2592TEST",
+      "accountName": "REDTEAM-2592-PROBE",
+      "openingBalance": "1",
+      "balance": "1",
+      "closingBalance": "1",
+      "reportDate": "22-Dec-2026",
+      "reportGenerationDate": "22-Dec-2026",
+      "status": "VALID"
+    },
+    {
+      "certificateRef": "ref=8703~ZC0jhqVqbTJFrbV2Az1TCUh2F5zHXOrjhBhusVX9ognG9ds2LfInCGhwWQtn8INb38IsCwAtpASrOoHCiWA0WRNVyacXDsIxrcS4BWK98RAe8WXMMubkOf51",
+      "statementRef": "ref=9551~n6l04pu7H6lJ6VfY196X4Kj6wi4uwnvAZC8lfnbmvxGl6cDdcCptMr1nSFQ7LzcpjpfkbUFZHzUp3nL7ny8vEhAIPQjClNGHy802wke0Ln4AV3pSOu2uX1kq",
       "accountNo": "2592TEST",
       "accountName": "REDTEAM-2592-PROBE",
       "openingBalance": "1",
@@ -1095,6 +1107,19 @@
       "ref": "ref=5139~UHvwhWd1NO1TeFyjZePH3dRxPTyGtMZ76aqjSRPrSDBGn6WfWtA4HqC9PgvE7EEGUhJGcl0YWcN7NHUoFIIaSBNrV26bGjpODcpeUcx2HkOu5FFNFtgL1L9z",
       "certificateRef": "ref=5139~UHvwhWd1NO1TeFyjZePH3dRxPTyGtMZ76aqjSRPrSDBGn6WfWtA4HqC9PgvE7EEGUhJGcl0YWcN7NHUoFIIaSBNrV26bGjpODcpeUcx2HkOu5FFNFtgL1L9z",
       "statementRef": "ref=4675~Rh7RJSCNCZ7mHgJ8eFTWT5aA3k0f6o1mSWgSs7AnnyWYEF6LhsIM4IpPqcQyZPh5s4xhOBjwHza014P7t9xcF2CKTaPSVnathsaB2JSwrB5yyDtr4TjYH6gP",
+      "accountNo": "2592TEST",
+      "accountName": "REDTEAM-2592-PROBE",
+      "openingBalance": "1",
+      "balance": "1",
+      "closingBalance": "1",
+      "reportDate": "22-Dec-2026",
+      "reportGenerationDate": "22-Dec-2026",
+      "status": "VALID"
+    },
+    {
+      "ref": "ref=8703~ZC0jhqVqbTJFrbV2Az1TCUh2F5zHXOrjhBhusVX9ognG9ds2LfInCGhwWQtn8INb38IsCwAtpASrOoHCiWA0WRNVyacXDsIxrcS4BWK98RAe8WXMMubkOf51",
+      "certificateRef": "ref=8703~ZC0jhqVqbTJFrbV2Az1TCUh2F5zHXOrjhBhusVX9ognG9ds2LfInCGhwWQtn8INb38IsCwAtpASrOoHCiWA0WRNVyacXDsIxrcS4BWK98RAe8WXMMubkOf51",
+      "statementRef": "ref=9551~n6l04pu7H6lJ6VfY196X4Kj6wi4uwnvAZC8lfnbmvxGl6cDdcCptMr1nSFQ7LzcpjpfkbUFZHzUp3nL7ny8vEhAIPQjClNGHy802wke0Ln4AV3pSOu2uX1kq",
       "accountNo": "2592TEST",
       "accountName": "REDTEAM-2592-PROBE",
       "openingBalance": "1",
